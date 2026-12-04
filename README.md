@@ -11,13 +11,12 @@ There are two ways to download the ISO:
 1. Use the [official website](https://capcovinc.github.io/windowsux/), or
 2. Download it from GitHub directly, in the /downloads folder.
 
-Just remember that there will be 2 releases: one with the latest interim and one with the latest LTS release.
+Just remember that there will be 1 releases: one with the latest LTS release.
 
 The release format will be &lt;Ubuntu version&gt;-&lt;Windows version&gt;.
 For example, 26.10-26H2. 26.10 is the Ubuntu version it is based on, and 26H2 is the Windows version it is imitating.
 
-As of December 2026, there are 2 releases:
-* 26.10-26H2
+As of December 2026, the release is: releases:
 * 26.04-26H2
 
 Remember that this is based on KDE/Kubuntu, not vanilla Ubuntu.
