@@ -1,7 +1,7 @@
 # WindowsUX
 WindowsUX: Windows, made entirely from Linux.
 
-Finally, a Linux that looks like Windows that you can use as your daily driver!
+## Finally, a Linux that looks like Windows that you can use as your daily driver!
 
 This is entirely a project of making Windows from Linux that is:
 1. not bloated,
