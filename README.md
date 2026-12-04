@@ -3,7 +3,7 @@ WindowsUX: Windows, made entirely from Linux.
 
 This is entirely a project of making Windows from Linux that is:
 1. not bloated,
-2. completely free and open source,
+2. completely free and open source (with the GNU GPL 3.0 copyleft license),
 3. consistent with the latest version of Windows and Ubuntu (including interim releases),
 4. and the opposite strategy as [Winux](https://winux.is).
 
