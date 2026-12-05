@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Active Window Decoration -->
+  <rect id="decoration-center" x="20" y="36" width="60" height="44" fill="#202020"/>
+  <path id="decoration-topleft" d="M 20,12 L 12,12 C 7.58,12 4,15.58 4,20 L 4,36 L 20,36 Z" fill="#202020"/>
+  <rect id="decoration-top" x="20" y="12" width="60" height="24" fill="#202020"/>
+  <path id="decoration-topright" d="M 80,12 L 88,12 C 92.42,12 96,15.58 96,20 L 96,36 L 80,36 Z" fill="#202020"/>
+  <rect id="decoration-left" x="4" y="36" width="16" height="44" fill="#202020"/>
+  <rect id="decoration-right" x="80" y="36" width="16" height="44" fill="#202020"/>
+  <path id="decoration-bottomleft" d="M 4,80 L 4,88 C 4,92.42 7.58,96 12,96 L 20,96 L 20,80 Z" fill="#202020"/>
+  <rect id="decoration-bottom" x="20" y="80" width="60" height="16" fill="#202020"/>
+  <path id="decoration-bottomright" d="M 96,80 L 96,88 C 96,92.42 92.42,96 88,96 L 80,96 L 80,80 Z" fill="#202020"/>
+
+  <!-- Inactive Window Decoration -->
+  <rect id="decoration-inactive-center" x="20" y="36" width="60" height="44" fill="#1b1b1b"/>
+  <path id="decoration-inactive-topleft" d="M 20,12 L 12,12 C 7.58,12 4,15.58 4,20 L 4,36 L 20,36 Z" fill="#1b1b1b"/>
+  <rect id="decoration-inactive-top" x="20" y="12" width="60" height="24" fill="#1b1b1b"/>
+  <path id="decoration-inactive-topright" d="M 80,12 L 88,12 C 92.42,12 96,15.58 96,20 L 96,36 L 80,36 Z" fill="#1b1b1b"/>
+  <rect id="decoration-inactive-left" x="4" y="36" width="16" height="44" fill="#1b1b1b"/>
+  <rect id="decoration-inactive-right" x="80" y="36" width="16" height="44" fill="#1b1b1b"/>
+  <path id="decoration-inactive-bottomleft" d="M 4,80 L 4,88 C 4,92.42 7.58,96 12,96 L 20,96 L 20,80 Z" fill="#1b1b1b"/>
+  <rect id="decoration-inactive-bottom" x="20" y="80" width="60" height="16" fill="#1b1b1b"/>
+  <path id="decoration-inactive-bottomright" d="M 96,80 L 96,88 C 96,92.42 92.42,96 88,96 L 80,96 L 80,80 Z" fill="#1b1b1b"/>
+</svg>

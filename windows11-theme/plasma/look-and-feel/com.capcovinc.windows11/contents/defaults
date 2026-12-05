@@ -1,0 +1,9 @@
+[kdeglobals][General]
+ColorScheme=Windows11Dark
+
+[plasmarc][Theme]
+name=Windows11-Plasma
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__Windows11-Window

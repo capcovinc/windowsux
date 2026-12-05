@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "capcovinc"
+      }
+    ],
+    "Category": "Window Decorations",
+    "Description": "Windows 11 Rounded Titlebar & Caption Buttons",
+    "Id": "Windows11-Window",
+    "License": "GPL-3.0",
+    "Name": "Windows 11",
+    "Version": "0.1.0"
+  }
+}

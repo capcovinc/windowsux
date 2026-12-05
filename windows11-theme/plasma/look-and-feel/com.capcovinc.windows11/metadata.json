@@ -1,0 +1,16 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "capcovinc"
+      }
+    ],
+    "Category": "Global Themes (Plasma 6)",
+    "Description": "Windows 11 Global Theme for KDE Plasma",
+    "Id": "com.capcovinc.windows11",
+    "License": "GPL-3.0",
+    "Name": "Windows 11",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}
